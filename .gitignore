@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+*.algo
+*.ex5
+*.user
+*.suo
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# Local logs / OS files
+*.log
+.DS_Store
+Thumbs.db
